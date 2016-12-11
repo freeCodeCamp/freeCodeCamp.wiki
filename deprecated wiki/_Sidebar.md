@@ -1,6 +1,6 @@
-**This wiki has moved to [our forum](https://forum.freecodecamp.com/c/wiki)**, where it has its own section. 
+⚠️ **This wiki has moved to [our forum](https://forum.freecodecamp.com/c/wiki).** ⚠️ 
 
-As a result, it's even easier to edit wiki articles and contribute new ones. 
+It has its own section there. As a result, it's even easier to edit wiki articles and contribute new ones. 
 
 Head on over: https://forum.freecodecamp.com/c/wiki 
 
